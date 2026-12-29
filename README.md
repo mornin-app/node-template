@@ -134,7 +134,7 @@ await sendEvent({ url, connection, secret }, "ticket_closed", { ticketNo: "T-42"
 
 `url`, `connection` and `secret` belong to one company's connection to your app. Keep them
 like a password. The last value is the id of the event: with the same id, a workflow never
-starts twice.
+starts twice within 7 days.
 
 ## The signature
 

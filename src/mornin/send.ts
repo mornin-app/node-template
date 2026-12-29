@@ -55,7 +55,7 @@ export async function sendEvent<K extends keyof EventTypes>(
   to: { url: string; connection: string; secret: string },
   type: K,
   data: EventTypes[K],
-  /** Keep the same id when you repeat an event: a workflow never starts twice for it. */
+  /** Keep the same id when you repeat an event: a workflow never starts twice for it within 7 days. */
   id: string = randomUUID(),
 ): Promise<void> {
   const payload = { type, id, occurredAt: new Date().toISOString(), data };
