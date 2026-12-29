@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Starter server for a Mornin app: verified requests, typed nodes, one file per node.",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=22.18"

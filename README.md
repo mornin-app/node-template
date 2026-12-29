@@ -156,6 +156,10 @@ scripts/           the sync
 test/              npm test
 ```
 
+## License
+
+[MIT](LICENSE)
+
 ## Türkçe
 
 Mornin uygulamaları için küçük bir Node.js + TypeScript sunucusu. İmza kontrolü, yönlendirme
